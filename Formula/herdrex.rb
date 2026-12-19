@@ -1,8 +1,8 @@
 class Herdrex < Formula
   desc "Serve a Herdr server as a Rex host"
   homepage "https://github.com/elonnzhang/herdrex"
-  url "https://github.com/elonnzhang/herdrex/archive/refs/tags/v0.2.3.tar.gz"
-  sha256 "2fded1cb11a0289c653b2b95b4dbc3a95502252e9d8659d14fe3446810d34670"
+  url "https://github.com/elonnzhang/herdrex/archive/refs/tags/v0.2.4.tar.gz"
+  sha256 "640036f06db5c9df95bfc8192d3266c6b08708d94da9769c868d7209ab5507cd"
   head "https://github.com/elonnzhang/herdrex.git", branch: "main"
 
   depends_on "go" => :build
